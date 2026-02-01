@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #0e1538;
+  display: flex;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.main {
+  position: relative;
+  background: rgba(0, 0, 0, 0.5);
+  height: 50vh;
+  width: 20vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+  /* z-index: 2; */
+}
+.main::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 200%;
+  background: linear-gradient(#00ccff, #d500f9);
+  animation: rotate 4s infinite linear;
+}
+.main::after {
+  content: " ";
+  position: absolute;
+  background-color: #0e1538;
+  inset: 5px;
+  border-radius: 16px;
+}
+
+.sub-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  color: white;
+  z-index: 2;
+}
+.sub-main h1 {
+  color: rgb(226, 226, 226);
+  font-size: 2rem;
+  font-weight: 600;
+  text-shadow: 2px 2px black;
+  z-index: 2;
+}
+.mail input {
+  background: transparent;
+  color: rgba(243, 241, 241, 0.904);
+  border: none;
+  border-bottom: 2px solid black;
+}
+
+.password input {
+  background: transparent;
+  color: rgba(243, 241, 241, 0.904);
+  border: none;
+  border-bottom: 2px solid black;
+}
+
+button {
+  background-color: rgba(0, 0, 255, 0.884);
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+}
+button:hover {
+  background-color: blueviolet;
+}
+button:active {
+  background-color: brown;
+}
+button:focus {
+  background-color: brown;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
